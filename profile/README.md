@@ -2,6 +2,15 @@
 
 [HistoricalData.net](https://historicaldata.net/) provides historical US stock and options data in CSV files for research and backtesting.
 
+## Reproduce a study
+
+Both studies use the July–December 2022 free samples. Each includes a Python script, a Jupyter notebook, a chart and machine-readable results.
+
+| Study | What the sample shows |
+| --- | --- |
+| [SPY options · Midpoint IV vs fitted IV](https://github.com/HistoricalData-net/option-volatility-research) | With 1–7 days left, the median absolute gap was **0.1512 volatility points** across all paired strikes and **0.0510** for strikes within 2% of spot. |
+| [Stocks · Survivorship bias and TWTR](https://github.com/HistoricalData-net/stock-survivorship-bias) | Screening a three-stock basket using December membership lowered the July 1–October 27 return by **14.79 percentage points** in this example. |
+
 ## Try a dataset in Python
 
 Start with the [free sample files](https://historicaldata.net/samples.html) for July–December 2022. Both examples read the ZIP directly using the Python standard library. No account or API key is required.
