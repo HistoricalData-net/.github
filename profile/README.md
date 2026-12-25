@@ -2,6 +2,11 @@
 
 [HistoricalData.net](https://historicaldata.net/) provides historical US stock and options data in CSV files for research and backtesting.
 
+## Run the tools
+
+- [**Backtest SPY options in Python**](https://github.com/HistoricalData-net/option-backtesting) — Compare covered calls, cash-secured puts, put spreads and iron condors. Change the target delta, expiration and fees, then inspect how next-session fills affect the result.
+- [**Connect an AI client through MCP**](https://github.com/HistoricalData-net/historicaldata-mcp) — Check coverage and preview a sample through the public endpoint, or run the local read-only server to summarize a downloaded CSV.
+
 ## Reproduce a study
 
 Both studies use the July–December 2022 free samples. Each includes a Python script, a Jupyter notebook, a chart and machine-readable results.
