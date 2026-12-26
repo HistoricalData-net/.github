@@ -2,6 +2,16 @@
 
 [HistoricalData.net](https://historicaldata.net/) provides historical US stock and options data in CSV files for research and backtesting.
 
+## Run a lesson in Google Colab
+
+Open a notebook and select **Runtime → Run all**. Each lesson reads and verifies the free samples.
+
+- [Build an SPX volatility surface with Python](https://colab.research.google.com/github/HistoricalData-net/option-volatility-research/blob/v1.1.0/spx-surface.ipynb)
+- [Backtest a SPY covered call in Python](https://colab.research.google.com/github/HistoricalData-net/option-backtesting/blob/v1.1.0/spy-covered-call.ipynb)
+- [Measure survivorship bias in a US stock backtest](https://colab.research.google.com/github/HistoricalData-net/stock-survivorship-bias/blob/v1.1.0/survivorship.ipynb)
+
+[When midpoint IV is missing](https://github.com/HistoricalData-net/option-volatility-research/tree/main/iv-fields) compares all eight midpoint status codes with the availability of fitted estimates.
+
 ## Run the tools
 
 - [**Backtest SPY options in Python**](https://github.com/HistoricalData-net/option-backtesting) — Compare covered calls, cash-secured puts, put spreads and iron condors. Change the target delta, expiration and fees, then inspect how next-session fills affect the result.
